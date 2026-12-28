@@ -115,7 +115,7 @@
       lb.close();
     };
     var syncScroll = function () {
-      if (!lb.open) document.documentElement.style.overflow = "";
+      document.documentElement.style.overflow = "";
     };
     lb.addEventListener("close", syncScroll);
     lb.addEventListener("cancel", syncScroll);

@@ -1,0 +1,9 @@
+__pycache__/
+build/
+dist/
+*.tmp
+kin1_accounts.json
+kin1_config.json
+kin1_session.json
+kin1_chat_history.json
+kin1_relay_data.json
