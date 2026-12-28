@@ -1,31 +1,32 @@
 <!DOCTYPE html>
+
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KIN1 Visuals 0.8.4 — зимнее издание · Скачать для CS2</title>
-  <meta name="description" content="KIN1 Visuals 0.8.4 — визуалы и оверлей для CS2 с мессенджером и поддержкой. Скачать для Windows 10/11.">
-  <meta name="theme-color" content="#060b14">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ru_RU">
-  <meta property="og:site_name" content="KIN1 Visuals">
-  <meta property="og:title" content="KIN1 Visuals 0.8.4 — зимнее издание">
-  <meta property="og:description" content="Чистый интерфейс, мгновенный инжект, оверлей HUD, мессенджер и поддержка в Discord. Скачать бесплатно для Windows 10/11.">
-  <meta property="og:url" content="https://g1ngurik.github.io/kin1-visuals/">
-  <meta property="og:image" content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="KIN1 Visuals 0.8.4 — зимнее издание">
-  <meta name="twitter:description" content="ESP, оверлей HUD, мессенджер и поддержка в Discord. Скачать бесплатно для Windows 10/11.">
-  <meta name="twitter:image" content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/fonts/fonts.css">
-  <link rel="stylesheet" href="css/style.css">
-  <script>document.documentElement.classList.add("js");</script>
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>KIN1 Visuals 0.8.4 — Hotfix</title>
+<meta content="KIN1 Visuals 0.8.4 — визуалы и оверлей для CS2 с мессенджером и поддержкой. Скачать для Windows 10/11." name="description"/>
+<meta content="#060b14" name="theme-color"/>
+<meta content="website" property="og:type"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="KIN1 Visuals" property="og:site_name"/>
+<meta content="KIN1 Visuals 0.8.4 — зимнее издание" property="og:title"/>
+<meta content="Чистый интерфейс, мгновенный инжект, оверлей HUD, мессенджер и поддержка в Discord. Скачать бесплатно для Windows 10/11." property="og:description"/>
+<meta content="https://g1ngurik.github.io/kin1-visuals/" property="og:url"/>
+<meta content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="KIN1 Visuals 0.8.4 — зимнее издание" name="twitter:title"/>
+<meta content="ESP, оверлей HUD, мессенджер и поддержка в Discord. Скачать бесплатно для Windows 10/11." name="twitter:description"/>
+<meta content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png" name="twitter:image"/>
+<link href="assets/img/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/img/favicon-64.png" rel="icon" sizes="64x64" type="image/png"/>
+<link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="assets/fonts/fonts.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -41,575 +42,511 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Перейти к содержанию</a>
-
-  <!-- иконки -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m12 5-2-2m2 2 2-2M12 19l-2 2m2-2 2 2M5.2 9.3l-2.7-.7m3.7 4.1-2.4 1.4M18.8 9.3l2.7-.7m-3.7 4.1 2.4 1.4"/></symbol>
-      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-      <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.8 2.8 5.4-5.7"/></symbol>
-      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
-      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="1.4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
-      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></symbol>
-      <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M7 14h10"/></symbol>
-      <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8H5.5L4 22V12a8 8 0 0 1 16 0Z"/><path d="M8.5 11h7M8.5 14.5h4.5"/></symbol>
-      <symbol id="i-support" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol>
-      <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"/><path d="M9 9.5h.01M15 9.5h.01"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
-      <symbol id="i-package" viewBox="0 0 24 24"><path d="m12 2.5 8.5 4.7v9.6L12 21.5l-8.5-4.7V7.2L12 2.5Z"/><path d="m3.8 7.4 8.2 4.6 8.2-4.6M12 12v9.5"/></symbol>
-      <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
-      <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h5M11 16.5h5"/></symbol>
-      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5"/></symbol>
-      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m21 15-5-4.5L6 20"/></symbol>
-      <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2.5h8l4.5 4.5v14.5H6V2.5Z"/><path d="M14 2.5V7h4.5M9 12h6M9 16h6"/></symbol>
-      <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10.5h14V9M10 13h4"/></symbol>
-      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.7h.01"/></symbol>
-      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></symbol>
-      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2H10"/></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
-      <symbol id="i-chev-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
-      <symbol id="i-chev-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
-      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-      <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></symbol>
-      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></symbol>
-    </defs>
-  </svg>
-
-  <div class="topline" aria-hidden="true"></div>
-  <canvas id="snow" aria-hidden="true"></canvas>
-
-  <!-- ШАПКА -->
-  <header class="topbar" id="topbar">
-    <div class="wrap">
-      <a class="brand" href="#top" aria-label="KIN1 Visuals — на главную">
-        <img src="assets/img/logo.png" alt="" width="40" height="40">
-        <span class="brand-name"><b>KIN1</b><small>Visuals</small></span>
-      </a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#features">Возможности</a>
-        <a href="#new">Что нового</a>
-        <a href="#gallery">Галерея</a>
-        <a href="#download">Скачать</a>
-        <a href="#help">Помощь</a>
-      </nav>
-      <a class="btn btn-primary btn-sm" href="#download">
-        <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<!-- иконки -->
+<svg aria-hidden="true" focusable="false" height="0" style="position:absolute" width="0">
+<defs>
+<symbol id="i-snow" viewbox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"></path><path d="m12 5-2-2m2 2 2-2M12 19l-2 2m2-2 2 2M5.2 9.3l-2.7-.7m3.7 4.1-2.4 1.4M18.8 9.3l2.7-.7m-3.7 4.1 2.4 1.4"></path></symbol>
+<symbol id="i-download" viewbox="0 0 24 24"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M4 19h16"></path></symbol>
+<symbol id="i-check" viewbox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"></path></symbol>
+<symbol id="i-check-circle" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.4 2.8 2.8 5.4-5.7"></path></symbol>
+<symbol id="i-layers" viewbox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="m3 12 9 5 9-5"></path><path d="m3 16 9 5 9-5"></path></symbol>
+<symbol id="i-target" viewbox="0 0 24 24"><circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="1.4"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></symbol>
+<symbol id="i-bolt" viewbox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"></path></symbol>
+<symbol id="i-keyboard" viewbox="0 0 24 24"><rect height="12" rx="2.5" width="19" x="2.5" y="6"></rect><path d="M6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M7 14h10"></path></symbol>
+<symbol id="i-sliders" viewbox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"></path><circle cx="15" cy="7" r="2"></circle><circle cx="9" cy="17" r="2"></circle></symbol>
+<symbol id="i-chat" viewbox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8H5.5L4 22V12a8 8 0 0 1 16 0Z"></path><path d="M8.5 11h7M8.5 14.5h4.5"></path></symbol>
+<symbol id="i-support" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4"></circle><path d="m5.6 5.6 3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"></path></symbol>
+<symbol id="i-smile" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 14.5c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2"></path><path d="M9 9.5h.01M15 9.5h.01"></path></symbol>
+<symbol id="i-phone" viewbox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"></path></symbol>
+<symbol id="i-package" viewbox="0 0 24 24"><path d="m12 2.5 8.5 4.7v9.6L12 21.5l-8.5-4.7V7.2L12 2.5Z"></path><path d="m3.8 7.4 8.2 4.6 8.2-4.6M12 12v9.5"></path></symbol>
+<symbol id="i-monitor" viewbox="0 0 24 24"><rect height="12.5" rx="2" width="19" x="2.5" y="4"></rect><path d="M8 20.5h8M12 16.5v4"></path></symbol>
+<symbol id="i-server" viewbox="0 0 24 24"><rect height="7" rx="2" width="18" x="3" y="4"></rect><rect height="7" rx="2" width="18" x="3" y="13"></rect><path d="M7 7.5h.01M7 16.5h.01M11 7.5h5M11 16.5h5"></path></symbol>
+<symbol id="i-trash" viewbox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.8 12.5h9.4L17.5 7M10 11v5M14 11v5"></path></symbol>
+<symbol id="i-image" viewbox="0 0 24 24"><rect height="16" rx="2.5" width="18" x="3" y="4"></rect><circle cx="8.5" cy="9.5" r="1.6"></circle><path d="m21 15-5-4.5L6 20"></path></symbol>
+<symbol id="i-file" viewbox="0 0 24 24"><path d="M6 2.5h8l4.5 4.5v14.5H6V2.5Z"></path><path d="M14 2.5V7h4.5M9 12h6M9 16h6"></path></symbol>
+<symbol id="i-archive" viewbox="0 0 24 24"><rect height="5" rx="1.5" width="18" x="3" y="4"></rect><path d="M5 9v10.5h14V9M10 13h4"></path></symbol>
+<symbol id="i-info" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 7.7h.01"></path></symbol>
+<symbol id="i-copy" viewbox="0 0 24 24"><rect height="11.5" rx="2" width="11.5" x="8.5" y="8.5"></rect><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"></path></symbol>
+<symbol id="i-external" viewbox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a2 2 0 0 1-2 2H5.5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2H10"></path></symbol>
+<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></symbol>
+<symbol id="i-chev-left" viewbox="0 0 24 24"><path d="m14.5 5-7 7 7 7"></path></symbol>
+<symbol id="i-chev-right" viewbox="0 0 24 24"><path d="m9.5 5 7 7-7 7"></path></symbol>
+<symbol id="i-x" viewbox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></symbol>
+<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+<symbol id="i-zoom" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M11 8v6M8 11h6"></path></symbol>
+<symbol id="i-star" viewbox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"></path></symbol>
+</defs>
+</svg>
+<div aria-hidden="true" class="topline"></div>
+<canvas aria-hidden="true" id="snow"></canvas>
+<!-- ШАПКА -->
+<header class="topbar" id="topbar">
+<div class="wrap">
+<a aria-label="KIN1 Visuals — на главную" class="brand" href="#top">
+<img alt="" height="40" src="assets/img/logo.png" width="40"/>
+<span class="brand-name"><b>KIN1</b><small>Visuals</small></span>
+</a>
+<nav aria-label="Основная навигация" class="nav">
+<a href="#features">Возможности</a>
+<a href="#new">Что нового</a>
+<a href="#gallery">Галерея</a>
+<a href="#download">Скачать</a>
+<a href="#help">Помощь</a>
+</nav>
+<a class="btn btn-primary btn-sm" href="#download">
+<svg aria-hidden="true" class="i"><use href="#i-download"></use></svg>
         Скачать
       </a>
-      <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="topbar">
-        <svg class="i" aria-hidden="true"><use href="#i-menu"/></svg>
-      </button>
-    </div>
-  </header>
-
-  <main id="main">
-    <!-- ГЕРОЙ -->
-    <section class="hero" id="top">
-      <svg class="garland" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true"><path class="wire" d="M0,8 Q600,104 1200,8"/><g class="bulb b0" style="--c:#f2c879"><line x1="36.0" y1="13.6" x2="36.0" y2="22.6"/><circle cx="36.0" cy="28.6" r="5.5"/><circle class="core" cx="36.0" cy="28.6" r="2"/></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="83.0" y1="20.4" x2="83.0" y2="29.4"/><circle cx="83.0" cy="35.4" r="5.5"/><circle class="core" cx="83.0" cy="35.4" r="2"/></g><g class="bulb b2" style="--c:#c9505e"><line x1="130.0" y1="26.5" x2="130.0" y2="35.5"/><circle cx="130.0" cy="41.5" r="5.5"/><circle class="core" cx="130.0" cy="41.5" r="2"/></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="177.0" y1="32.1" x2="177.0" y2="41.1"/><circle cx="177.0" cy="47.1" r="5.5"/><circle class="core" cx="177.0" cy="47.1" r="2"/></g><g class="bulb b4" style="--c:#fff1d6"><line x1="224.0" y1="37.1" x2="224.0" y2="46.1"/><circle cx="224.0" cy="52.1" r="5.5"/><circle class="core" cx="224.0" cy="52.1" r="2"/></g><g class="bulb b0" style="--c:#f2c879"><line x1="271.0" y1="41.6" x2="271.0" y2="50.6"/><circle cx="271.0" cy="56.6" r="5.5"/><circle class="core" cx="271.0" cy="56.6" r="2"/></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="318.0" y1="45.4" x2="318.0" y2="54.4"/><circle cx="318.0" cy="60.4" r="5.5"/><circle class="core" cx="318.0" cy="60.4" r="2"/></g><g class="bulb b2" style="--c:#c9505e"><line x1="365.0" y1="48.6" x2="365.0" y2="57.6"/><circle cx="365.0" cy="63.6" r="5.5"/><circle class="core" cx="365.0" cy="63.6" r="2"/></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="412.0" y1="51.3" x2="412.0" y2="60.3"/><circle cx="412.0" cy="66.3" r="5.5"/><circle class="core" cx="412.0" cy="66.3" r="2"/></g><g class="bulb b4" style="--c:#fff1d6"><line x1="459.0" y1="53.3" x2="459.0" y2="62.3"/><circle cx="459.0" cy="68.3" r="5.5"/><circle class="core" cx="459.0" cy="68.3" r="2"/></g><g class="bulb b0" style="--c:#f2c879"><line x1="506.0" y1="54.8" x2="506.0" y2="63.8"/><circle cx="506.0" cy="69.8" r="5.5"/><circle class="core" cx="506.0" cy="69.8" r="2"/></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="553.0" y1="55.7" x2="553.0" y2="64.7"/><circle cx="553.0" cy="70.7" r="5.5"/><circle class="core" cx="553.0" cy="70.7" r="2"/></g><g class="bulb b2" style="--c:#c9505e"><line x1="600.0" y1="56.0" x2="600.0" y2="65.0"/><circle cx="600.0" cy="71.0" r="5.5"/><circle class="core" cx="600.0" cy="71.0" r="2"/></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="647.0" y1="55.7" x2="647.0" y2="64.7"/><circle cx="647.0" cy="70.7" r="5.5"/><circle class="core" cx="647.0" cy="70.7" r="2"/></g><g class="bulb b4" style="--c:#fff1d6"><line x1="694.0" y1="54.8" x2="694.0" y2="63.8"/><circle cx="694.0" cy="69.8" r="5.5"/><circle class="core" cx="694.0" cy="69.8" r="2"/></g><g class="bulb b0" style="--c:#f2c879"><line x1="741.0" y1="53.3" x2="741.0" y2="62.3"/><circle cx="741.0" cy="68.3" r="5.5"/><circle class="core" cx="741.0" cy="68.3" r="2"/></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="788.0" y1="51.3" x2="788.0" y2="60.3"/><circle cx="788.0" cy="66.3" r="5.5"/><circle class="core" cx="788.0" cy="66.3" r="2"/></g><g class="bulb b2" style="--c:#c9505e"><line x1="835.0" y1="48.6" x2="835.0" y2="57.6"/><circle cx="835.0" cy="63.6" r="5.5"/><circle class="core" cx="835.0" cy="63.6" r="2"/></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="882.0" y1="45.4" x2="882.0" y2="54.4"/><circle cx="882.0" cy="60.4" r="5.5"/><circle class="core" cx="882.0" cy="60.4" r="2"/></g><g class="bulb b4" style="--c:#fff1d6"><line x1="929.0" y1="41.6" x2="929.0" y2="50.6"/><circle cx="929.0" cy="56.6" r="5.5"/><circle class="core" cx="929.0" cy="56.6" r="2"/></g><g class="bulb b0" style="--c:#f2c879"><line x1="976.0" y1="37.1" x2="976.0" y2="46.1"/><circle cx="976.0" cy="52.1" r="5.5"/><circle class="core" cx="976.0" cy="52.1" r="2"/></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="1023.0" y1="32.1" x2="1023.0" y2="41.1"/><circle cx="1023.0" cy="47.1" r="5.5"/><circle class="core" cx="1023.0" cy="47.1" r="2"/></g><g class="bulb b2" style="--c:#c9505e"><line x1="1070.0" y1="26.5" x2="1070.0" y2="35.5"/><circle cx="1070.0" cy="41.5" r="5.5"/><circle class="core" cx="1070.0" cy="41.5" r="2"/></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="1117.0" y1="20.4" x2="1117.0" y2="29.4"/><circle cx="1117.0" cy="35.4" r="5.5"/><circle class="core" cx="1117.0" cy="35.4" r="2"/></g><g class="bulb b4" style="--c:#fff1d6"><line x1="1164.0" y1="13.6" x2="1164.0" y2="22.6"/><circle cx="1164.0" cy="28.6" r="5.5"/><circle class="core" cx="1164.0" cy="28.6" r="2"/></g></svg>
-      <div class="wrap">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">
-              <svg class="i" aria-hidden="true"><use href="#i-snow"/></svg>
+<button aria-controls="topbar" aria-expanded="false" aria-label="Открыть меню" class="nav-toggle" id="navToggle" type="button">
+<svg aria-hidden="true" class="i"><use href="#i-menu"></use></svg>
+</button>
+</div>
+</header>
+<main id="main">
+<!-- ГЕРОЙ -->
+<section class="hero" id="top">
+<svg aria-hidden="true" class="garland" preserveaspectratio="none" viewbox="0 0 1200 110"><path class="wire" d="M0,8 Q600,104 1200,8"></path><g class="bulb b0" style="--c:#f2c879"><line x1="36.0" x2="36.0" y1="13.6" y2="22.6"></line><circle cx="36.0" cy="28.6" r="5.5"></circle><circle class="core" cx="36.0" cy="28.6" r="2"></circle></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="83.0" x2="83.0" y1="20.4" y2="29.4"></line><circle cx="83.0" cy="35.4" r="5.5"></circle><circle class="core" cx="83.0" cy="35.4" r="2"></circle></g><g class="bulb b2" style="--c:#c9505e"><line x1="130.0" x2="130.0" y1="26.5" y2="35.5"></line><circle cx="130.0" cy="41.5" r="5.5"></circle><circle class="core" cx="130.0" cy="41.5" r="2"></circle></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="177.0" x2="177.0" y1="32.1" y2="41.1"></line><circle cx="177.0" cy="47.1" r="5.5"></circle><circle class="core" cx="177.0" cy="47.1" r="2"></circle></g><g class="bulb b4" style="--c:#fff1d6"><line x1="224.0" x2="224.0" y1="37.1" y2="46.1"></line><circle cx="224.0" cy="52.1" r="5.5"></circle><circle class="core" cx="224.0" cy="52.1" r="2"></circle></g><g class="bulb b0" style="--c:#f2c879"><line x1="271.0" x2="271.0" y1="41.6" y2="50.6"></line><circle cx="271.0" cy="56.6" r="5.5"></circle><circle class="core" cx="271.0" cy="56.6" r="2"></circle></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="318.0" x2="318.0" y1="45.4" y2="54.4"></line><circle cx="318.0" cy="60.4" r="5.5"></circle><circle class="core" cx="318.0" cy="60.4" r="2"></circle></g><g class="bulb b2" style="--c:#c9505e"><line x1="365.0" x2="365.0" y1="48.6" y2="57.6"></line><circle cx="365.0" cy="63.6" r="5.5"></circle><circle class="core" cx="365.0" cy="63.6" r="2"></circle></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="412.0" x2="412.0" y1="51.3" y2="60.3"></line><circle cx="412.0" cy="66.3" r="5.5"></circle><circle class="core" cx="412.0" cy="66.3" r="2"></circle></g><g class="bulb b4" style="--c:#fff1d6"><line x1="459.0" x2="459.0" y1="53.3" y2="62.3"></line><circle cx="459.0" cy="68.3" r="5.5"></circle><circle class="core" cx="459.0" cy="68.3" r="2"></circle></g><g class="bulb b0" style="--c:#f2c879"><line x1="506.0" x2="506.0" y1="54.8" y2="63.8"></line><circle cx="506.0" cy="69.8" r="5.5"></circle><circle class="core" cx="506.0" cy="69.8" r="2"></circle></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="553.0" x2="553.0" y1="55.7" y2="64.7"></line><circle cx="553.0" cy="70.7" r="5.5"></circle><circle class="core" cx="553.0" cy="70.7" r="2"></circle></g><g class="bulb b2" style="--c:#c9505e"><line x1="600.0" x2="600.0" y1="56.0" y2="65.0"></line><circle cx="600.0" cy="71.0" r="5.5"></circle><circle class="core" cx="600.0" cy="71.0" r="2"></circle></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="647.0" x2="647.0" y1="55.7" y2="64.7"></line><circle cx="647.0" cy="70.7" r="5.5"></circle><circle class="core" cx="647.0" cy="70.7" r="2"></circle></g><g class="bulb b4" style="--c:#fff1d6"><line x1="694.0" x2="694.0" y1="54.8" y2="63.8"></line><circle cx="694.0" cy="69.8" r="5.5"></circle><circle class="core" cx="694.0" cy="69.8" r="2"></circle></g><g class="bulb b0" style="--c:#f2c879"><line x1="741.0" x2="741.0" y1="53.3" y2="62.3"></line><circle cx="741.0" cy="68.3" r="5.5"></circle><circle class="core" cx="741.0" cy="68.3" r="2"></circle></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="788.0" x2="788.0" y1="51.3" y2="60.3"></line><circle cx="788.0" cy="66.3" r="5.5"></circle><circle class="core" cx="788.0" cy="66.3" r="2"></circle></g><g class="bulb b2" style="--c:#c9505e"><line x1="835.0" x2="835.0" y1="48.6" y2="57.6"></line><circle cx="835.0" cy="63.6" r="5.5"></circle><circle class="core" cx="835.0" cy="63.6" r="2"></circle></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="882.0" x2="882.0" y1="45.4" y2="54.4"></line><circle cx="882.0" cy="60.4" r="5.5"></circle><circle class="core" cx="882.0" cy="60.4" r="2"></circle></g><g class="bulb b4" style="--c:#fff1d6"><line x1="929.0" x2="929.0" y1="41.6" y2="50.6"></line><circle cx="929.0" cy="56.6" r="5.5"></circle><circle class="core" cx="929.0" cy="56.6" r="2"></circle></g><g class="bulb b0" style="--c:#f2c879"><line x1="976.0" x2="976.0" y1="37.1" y2="46.1"></line><circle cx="976.0" cy="52.1" r="5.5"></circle><circle class="core" cx="976.0" cy="52.1" r="2"></circle></g><g class="bulb b1" style="--c:#bfe1ff"><line x1="1023.0" x2="1023.0" y1="32.1" y2="41.1"></line><circle cx="1023.0" cy="47.1" r="5.5"></circle><circle class="core" cx="1023.0" cy="47.1" r="2"></circle></g><g class="bulb b2" style="--c:#c9505e"><line x1="1070.0" x2="1070.0" y1="26.5" y2="35.5"></line><circle cx="1070.0" cy="41.5" r="5.5"></circle><circle class="core" cx="1070.0" cy="41.5" r="2"></circle></g><g class="bulb b3" style="--c:#8fe6c0"><line x1="1117.0" x2="1117.0" y1="20.4" y2="29.4"></line><circle cx="1117.0" cy="35.4" r="5.5"></circle><circle class="core" cx="1117.0" cy="35.4" r="2"></circle></g><g class="bulb b4" style="--c:#fff1d6"><line x1="1164.0" x2="1164.0" y1="13.6" y2="22.6"></line><circle cx="1164.0" cy="28.6" r="5.5"></circle><circle class="core" cx="1164.0" cy="28.6" r="2"></circle></g></svg>
+<div class="wrap">
+<div class="hero-grid">
+<div class="hero-copy">
+<span class="eyebrow">
+<svg aria-hidden="true" class="i"><use href="#i-snow"></use></svg>
               Hotfix 0.8.4 · встроенный релей
             </span>
-            <h1>KIN1<br><span class="grad">Visuals</span></h1>
-            <p class="hero-lead">
-              Визуалы, оверлей, мессенджер и поддержка в одном окне.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="#download">
-                <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+<h1>KIN1<br/><span class="grad">Visuals</span></h1>
+<p class="hero-lead">Визуалы, оверлей и встроенный релей — без ручной настройки.</p>
+<div class="hero-actions">
+<a class="btn btn-primary btn-lg" href="#download">
+<svg aria-hidden="true" class="i"><use href="#i-download"></use></svg>
                 Скачать для Windows
               </a>
-              <a class="btn btn-ghost btn-lg" href="#new">
-                <svg class="i" aria-hidden="true"><use href="#i-star"/></svg>
+<a class="btn btn-ghost btn-lg" href="#new">
+<svg aria-hidden="true" class="i"><use href="#i-star"></use></svg>
                 Что нового в 0.8.4
               </a>
-            </div>
-            <div class="hero-meta">
-              <span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Windows 10/11</span>
-              <span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Бесплатно</span>
-              <span><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Русский интерфейс</span>
-            </div>
-          </div>
-
-          <div class="hero-art">
-            <div class="hero-shot">
-              <img src="assets/screens/home.webp" alt="Главное окно KIN1 Visuals 0.8.4: обзор, статус системы и выбор зимней темы" width="1200" height="790" fetchpriority="high">
-            </div>
-            <div class="float-badge fb-1" aria-hidden="true">
-              <span class="fb-ico"><svg class="i"><use href="#i-snow"/></svg></span>
-              <span><b>Зимнее издание</b><small>Версия 0.8.4</small></span>
-            </div>
-            <div class="float-badge fb-2" aria-hidden="true">
-              <span class="fb-ico ice"><svg class="i"><use href="#i-support"/></svg></span>
-              <span><b>Поддержка онлайн</b><small><i class="dot-live"></i>11:00–00:00 ВЛД</small></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="stats reveal">
-          <div class="stat"><b>0.8.4</b><span>актуальная версия</span></div>
-          <div class="stat"><b>40 <em>МБ</em></b><span>установщик для Windows</span></div>
-          <div class="stat"><b>F2–F9</b><span>горячие клавиши</span></div>
-          <div class="stat"><b>11:00–00:00</b><span>поддержка · время ВЛД</span></div>
-        </div>
-      </div>
-      <div class="hills" aria-hidden="true">
-        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
-          <path d="M0 70C220 10 420 100 720 52 980 10 1180 78 1440 34V110H0Z" fill="rgba(143,199,240,.065)"/>
-          <path d="M0 92C260 50 520 110 760 78 1000 46 1220 96 1440 66V110H0Z" fill="rgba(190,220,255,.05)"/>
-        </svg>
-      </div>
-    </section>
-
-    <!-- БЕГУЩАЯ СТРОКА -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <div class="ticker-group">
-          <span>ESP И ВИЗУАЛЫ</span><span>ОВЕРЛЕЙ HUD</span><span>МГНОВЕННЫЙ ИНЖЕКТ</span><span>F2–F9</span><span>ПРЕСЕТЫ</span><span>ЗИМНИЙ РЕЖИМ</span><span>МЕССЕНДЖЕР</span><span>СТИКЕРЫ</span><span>ЗВОНКИ</span><span>ПОДДЕРЖКА DISCORD</span>
-        </div>
-        <div class="ticker-group">
-          <span>ESP И ВИЗУАЛЫ</span><span>ОВЕРЛЕЙ HUD</span><span>МГНОВЕННЫЙ ИНЖЕКТ</span><span>F2–F9</span><span>ПРЕСЕТЫ</span><span>ЗИМНИЙ РЕЖИМ</span><span>МЕССЕНДЖЕР</span><span>СТИКЕРЫ</span><span>ЗВОНКИ</span><span>ПОДДЕРЖКА DISCORD</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- ВОЗМОЖНОСТИ -->
-    <section id="features">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Возможности</span>
-          <h2>Всё для чистого оверлея — в одном окне</h2>
-          <p>Основные функции в одном окне.</p>
-        </div>
-        <div class="features">
-          <article class="feature reveal">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg></span>
-            <h3>Визуалы и ESP</h3>
-            <p>Рамки, HP, ники, дистанция, снаплайны и FOV-круг.</p>
-            <div class="tags"><span class="tag">Bounding box</span><span class="tag">HP и ник</span><span class="tag">Снаплайны</span></div>
-          </article>
-          <article class="feature reveal" style="--d:.06s">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span>
-            <h3>Оверлей HUD</h3>
-            <p>Прозрачный HUD с уведомлениями, водяным знаком и цветами.</p>
-            <div class="tags"><span class="tag">Click-through</span><span class="tag">Прозрачность</span><span class="tag">6 палитр</span></div>
-          </article>
-          <article class="feature reveal" style="--d:.12s">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg></span>
-            <h3>Мгновенный инжект</h3>
-            <p>Автопоиск cs2.exe, подключение и переподключение.</p>
-            <div class="tags"><span class="tag">CS2</span><span class="tag">client.dll</span><span class="tag">Автопоиск</span></div>
-          </article>
-          <article class="feature reveal">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-keyboard"/></svg></span>
-            <h3>Горячие клавиши</h3>
-            <p>Глобальные клавиши для основных переключателей и выхода.</p>
-            <div class="tags"><span class="tag">F5–F8</span><span class="tag">F9 выход</span><span class="tag">Глобально</span></div>
-          </article>
-          <article class="feature reveal" style="--d:.06s">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-snow"/></svg></span>
-            <h3>Зимний режим и снег</h3>
-            <p>Зимние темы, гирлянда и отключаемый снег.</p>
-            <div class="tags"><span class="tag">Снегопад</span><span class="tag">Гирлянда</span><span class="tag">6 тем</span></div>
-          </article>
-          <article class="feature reveal" style="--d:.12s">
-            <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg></span>
-            <h3>Пресеты и автосохранение</h3>
-            <p>Пресеты в JSON, темы и локальные аккаунты.</p>
-            <div class="tags"><span class="tag">JSON</span><span class="tag">Автосохранение</span><span class="tag">Локально</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ЧТО НОВОГО -->
-    <section id="new">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Обновление 0.8.4</span>
-          <h2>Мессенджер и Поддержка — теперь внутри</h2>
-          <p>Два новых раздела — в боковом меню.</p>
-        </div>
-
-        <article class="showcase reveal">
-          <div class="copy">
-            <span class="pill gold"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>06 · Мессенджер</span>
-            <h3>Сообщения и вызовы по нику</h3>
-            <p>Личные сообщения между пользователями через сервер связи.</p>
-            <ul class="checklist">
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Диалоги по нику: <b>3–16 букв, цифр или «_»</b></span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>История переписки и непрочитанные — отдельно для каждого аккаунта</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Новогодние стикеры: <b>8 встроенных</b> и собственные</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Голосовые звонки: приглашение, принятие, отклонение, «занято», таймер и гудки</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Работает через релей <b>kin1_relay.exe</b> — без прямого подключения к собеседнику</span></li>
-            </ul>
-          </div>
-          <figure class="shot">
-            <img src="assets/screens/messenger.webp" alt="Раздел «Мессенджер»: диалог с собеседником, отправленные стикеры и панель ввода" width="1200" height="790" loading="lazy">
-            <figcaption>Раздел «Мессенджер»</figcaption>
-          </figure>
-        </article>
-
-        <article class="showcase rev reveal">
-          <div class="copy">
-            <span class="pill"><svg class="i" aria-hidden="true"><use href="#i-support"/></svg>07 · Поддержка</span>
-            <h3>Сообщение из приложения — прямо в Discord</h3>
-            <p>Обращения приходят в Discord-ветку, ответы возвращаются в приложение.</p>
-            <ul class="checklist">
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>График поддержки: <b>11:00–00:00 по Владивостоку</b> (UTC+10)</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Вне графика — авто-ответ, сообщение не теряется</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Статус сервера, время ВЛД и состояние Discord-бота в реальном времени</span></li>
-              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Адрес релея меняется прямо в приложении: «Сервер связи»</span></li>
-            </ul>
-            <div class="note">
-              <svg class="i" aria-hidden="true"><use href="#i-info"/></svg>
-              <span>Релей уже встроен и запускается автоматически. <a href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_RELAY_README.md" target="_blank" rel="noopener">Настройка Discord-бота</a>.</span>
-            </div>
-          </div>
-          <figure class="shot">
-            <img src="assets/screens/support.webp" alt="Раздел «Поддержка»: диалог с поддержкой, график 11:00–00:00 и адрес сервера связи" width="1200" height="790" loading="lazy">
-            <figcaption>Раздел «Поддержка»</figcaption>
-          </figure>
-        </article>
-
-        <div class="duo">
-          <article class="showcase reveal">
-            <div class="copy">
-              <span class="pill gold"><svg class="i" aria-hidden="true"><use href="#i-smile"/></svg>Стикеры</span>
-              <h3>Новогодние и свои</h3>
-              <p>Встроенные и собственные стикеры.</p>
-            </div>
-            <figure class="shot">
-              <img src="assets/screens/stickers.webp" alt="Панель стикеров с новогодними стикерами и кнопкой создания своего" width="1200" height="790" loading="lazy">
-              <figcaption>Панель стикеров</figcaption>
-            </figure>
-          </article>
-          <article class="showcase reveal" style="--d:.08s">
-            <div class="copy">
-              <span class="pill"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Звонки</span>
-              <h3>Вызов, таймер и гудки</h3>
-              <p>Вызовы с таймером и гудками, без передачи голоса.</p>
-            </div>
-            <figure class="shot">
-              <img src="assets/screens/call.webp" alt="Оверлей активного звонка в мессенджере с аватаром, таймером и кнопкой завершения" width="1200" height="790" loading="lazy">
-              <figcaption>Активный звонок</figcaption>
-            </figure>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ГАЛЕРЕЯ -->
-    <section id="gallery">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Галерея</span>
-          <h2>Как это выглядит</h2>
-          <p>Нажми на скриншот, чтобы открыть его крупнее.</p>
-        </div>
-        <div class="gallery">
-          <button class="g-item reveal" type="button" data-full="assets/screens/auth.webp" data-title="Вход в приложение — зимнее окно">
-            <img src="assets/screens/auth.webp" alt="Зимнее окно входа KIN1 Visuals с гирляндой, снеговиком и подарками" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Вход в приложение<small>Зимнее окно с гирляндой и подарками</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" style="--d:.06s" type="button" data-full="assets/screens/home.webp" data-title="Обзор — статус системы">
-            <img src="assets/screens/home.webp" alt="Главный экран «Обзор» с статусом системы, модулями и выбором акцента" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Обзор<small>Статус системы, модули и акцент</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" type="button" data-full="assets/screens/esp.webp" data-title="Визуалы — маркеры и трасса">
-            <img src="assets/screens/esp.webp" alt="Раздел «Визуалы»: маркеры, трасса, состояние связи и горячие клавиши" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Визуалы<small>Маркеры, трасса и горячие клавиши</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" style="--d:.06s" type="button" data-full="assets/screens/render.webp" data-title="Оверлей — слои HUD и прозрачность">
-            <img src="assets/screens/render.webp" alt="Раздел «Оверлей»: слои HUD, статус-строка, прозрачность, FOV и акцент" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Оверлей<small>Слои HUD, прозрачность и акцент</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" type="button" data-full="assets/screens/messenger.webp" data-title="Мессенджер — диалог и стикеры">
-            <img src="assets/screens/messenger.webp" alt="Мессенджер: диалог с friend_1, отправленные стикеры «Снеговик» и «Мишка»" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Мессенджер<small>Диалог, стикеры и статусы доставки</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" style="--d:.06s" type="button" data-full="assets/screens/stickers.webp" data-title="Стикеры — встроенные и свои">
-            <img src="assets/screens/stickers.webp" alt="Панель стикеров: Снеговик, Ёлка, Подарок, Снежинка, Дед Мороз, Звезда, Колокольчик, Свеча" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Стикеры<small>Восемь встроенных и кнопка «Создать стикер»</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" type="button" data-full="assets/screens/support.webp" data-title="Поддержка — чат и сервер связи">
-            <img src="assets/screens/support.webp" alt="Поддержка: переписка с поддержкой, статус Discord-бота и адрес сервера связи" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Поддержка<small>Чат, график 11:00–00:00 и сервер связи</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-          <button class="g-item reveal" style="--d:.06s" type="button" data-full="assets/screens/call.webp" data-title="Звонок — активный вызов">
-            <img src="assets/screens/call.webp" alt="Оверлей активного звонка с аватаром, таймером 00:00 и кнопкой «Завершить»" width="1200" height="790" loading="lazy">
-            <span class="g-cap"><span>Звонок<small>Активный вызов с таймером и гудками</small></span><svg class="i" aria-hidden="true"><use href="#i-zoom"/></svg></span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ЗАГРУЗКИ -->
-    <section id="download">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Загрузки</span>
-          <h2>Скачать KIN1 Visuals 0.8.4</h2>
-          <p>Установщик или portable-версия на GitHub Releases.</p>
-        </div>
-
-        <div class="dl-top">
-          <article class="dl-card main reveal">
-            <span class="dl-flag">Рекомендуется</span>
-            <span class="dl-icon"><svg class="i" aria-hidden="true"><use href="#i-package"/></svg></span>
-            <h3>Установщик</h3>
-            <div class="dl-file">KIN1_Visuals_Setup_0.8.4.exe</div>
-            <p class="dl-desc">Установка в систему, ярлыки и деинсталлятор.</p>
-            <div class="chips">
-              <span class="chip"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg>Windows 10/11</span>
-              <span class="chip">39.9 МБ</span>
-              <span class="chip">v0.8.4</span>
-            </div>
-            <div class="dl-action">
-              <a class="btn btn-primary btn-lg btn-block" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_Visuals_Setup_0.8.4.exe" download>
-                <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+</div>
+<div class="hero-meta">
+<span><svg aria-hidden="true" class="i"><use href="#i-check"></use></svg>Windows 10/11</span>
+<span><svg aria-hidden="true" class="i"><use href="#i-check"></use></svg>Бесплатно</span>
+<span><svg aria-hidden="true" class="i"><use href="#i-check"></use></svg>Русский интерфейс</span>
+</div>
+</div>
+<div class="hero-art">
+<div class="hero-shot">
+<img alt="Главное окно KIN1 Visuals 0.8.4: обзор, статус системы и выбор зимней темы" fetchpriority="high" height="790" src="assets/screens/home.webp" width="1200"/>
+</div>
+<div aria-hidden="true" class="float-badge fb-1">
+<span class="fb-ico"><svg class="i"><use href="#i-snow"></use></svg></span>
+<span><b>Зимнее издание</b><small>Версия 0.8.4</small></span>
+</div>
+<div aria-hidden="true" class="float-badge fb-2">
+<span class="fb-ico ice"><svg class="i"><use href="#i-support"></use></svg></span>
+<span><b>Поддержка онлайн</b><small><i class="dot-live"></i>11:00–00:00 ВЛД</small></span>
+</div>
+</div>
+</div>
+<div class="stats reveal">
+<div class="stat"><b>0.8.4</b><span>актуальная версия</span></div>
+<div class="stat"><b>40<em> МБ</em></b><span>установщик для Windows</span></div>
+<div class="stat"><b>F2–F9</b><span>горячие клавиши</span></div>
+<div class="stat"><b>11:00–00:00</b><span>поддержка · время ВЛД</span></div>
+</div>
+</div>
+<div aria-hidden="true" class="hills">
+<svg preserveaspectratio="none" viewbox="0 0 1440 110">
+<path d="M0 70C220 10 420 100 720 52 980 10 1180 78 1440 34V110H0Z" fill="rgba(143,199,240,.065)"></path>
+<path d="M0 92C260 50 520 110 760 78 1000 46 1220 96 1440 66V110H0Z" fill="rgba(190,220,255,.05)"></path>
+</svg>
+</div>
+</section>
+<!-- БЕГУЩАЯ СТРОКА -->
+<div aria-hidden="true" class="ticker">
+<div class="ticker-track">
+<div class="ticker-group">
+<span>ESP И ВИЗУАЛЫ</span><span>ОВЕРЛЕЙ HUD</span><span>МГНОВЕННЫЙ ИНЖЕКТ</span><span>F2–F9</span><span>ПРЕСЕТЫ</span><span>ЗИМНИЙ РЕЖИМ</span><span>МЕССЕНДЖЕР</span><span>СТИКЕРЫ</span><span>ЗВОНКИ</span><span>ПОДДЕРЖКА DISCORD</span>
+</div>
+<div class="ticker-group">
+<span>ESP И ВИЗУАЛЫ</span><span>ОВЕРЛЕЙ HUD</span><span>МГНОВЕННЫЙ ИНЖЕКТ</span><span>F2–F9</span><span>ПРЕСЕТЫ</span><span>ЗИМНИЙ РЕЖИМ</span><span>МЕССЕНДЖЕР</span><span>СТИКЕРЫ</span><span>ЗВОНКИ</span><span>ПОДДЕРЖКА DISCORD</span>
+</div>
+</div>
+</div>
+<!-- ВОЗМОЖНОСТИ -->
+<section id="features">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="kicker">Возможности</span>
+<h2>Всё для чистого оверлея — в одном окне</h2>
+<p>Основные функции в одном окне.</p>
+</div>
+<div class="features">
+<article class="feature reveal">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-target"></use></svg></span>
+<h3>Визуалы и ESP</h3>
+<p>Рамки, HP, ники, дистанция, снаплайны и FOV-круг.</p>
+<div class="tags"><span class="tag">Bounding box</span><span class="tag">HP и ник</span><span class="tag">Снаплайны</span></div>
+</article>
+<article class="feature reveal" style="--d:.06s">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-layers"></use></svg></span>
+<h3>Оверлей HUD</h3>
+<p>Прозрачный HUD с уведомлениями, водяным знаком и цветами.</p>
+<div class="tags"><span class="tag">Click-through</span><span class="tag">Прозрачность</span><span class="tag">6 палитр</span></div>
+</article>
+<article class="feature reveal" style="--d:.12s">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-bolt"></use></svg></span>
+<h3>Мгновенный инжект</h3>
+<p>Автопоиск cs2.exe, подключение и переподключение.</p>
+<div class="tags"><span class="tag">CS2</span><span class="tag">client.dll</span><span class="tag">Автопоиск</span></div>
+</article>
+<article class="feature reveal">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-keyboard"></use></svg></span>
+<h3>Горячие клавиши</h3>
+<p>Глобальные клавиши для основных переключателей и выхода.</p>
+<div class="tags"><span class="tag">F5–F8</span><span class="tag">F9 выход</span><span class="tag">Глобально</span></div>
+</article>
+<article class="feature reveal" style="--d:.06s">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-snow"></use></svg></span>
+<h3>Зимний режим и снег</h3>
+<p>Зимние темы, гирлянда и отключаемый снег.</p>
+<div class="tags"><span class="tag">Снегопад</span><span class="tag">Гирлянда</span><span class="tag">6 тем</span></div>
+</article>
+<article class="feature reveal" style="--d:.12s">
+<span class="ico"><svg aria-hidden="true" class="i"><use href="#i-sliders"></use></svg></span>
+<h3>Пресеты и автосохранение</h3>
+<p>Пресеты в JSON, темы и локальные аккаунты.</p>
+<div class="tags"><span class="tag">JSON</span><span class="tag">Автосохранение</span><span class="tag">Локально</span></div>
+</article>
+</div>
+</div>
+</section>
+<!-- ЧТО НОВОГО -->
+<section id="new">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="kicker">Обновление 0.8.4</span>
+<h2>Мессенджер и Поддержка — теперь внутри</h2>
+<p>Два новых раздела — в боковом меню.</p>
+</div>
+<article class="showcase reveal">
+<div class="copy">
+<span class="pill gold"><svg aria-hidden="true" class="i"><use href="#i-chat"></use></svg>06 · Мессенджер</span>
+<h3>Сообщения и вызовы по нику</h3>
+<p>Личные сообщения между пользователями через сервер связи.</p>
+<ul class="checklist">
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Диалоги по нику: <b>3–16 букв, цифр или «_»</b></span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>История переписки и непрочитанные — отдельно для каждого аккаунта</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Новогодние стикеры: <b>8 встроенных</b> и собственные</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Голосовые звонки: приглашение, принятие, отклонение, «занято», таймер и гудки</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Работает через релей <b>kin1_relay.exe</b> — без прямого подключения к собеседнику</span></li>
+</ul>
+</div>
+<figure class="shot">
+<img alt="Раздел «Мессенджер»: диалог с собеседником, отправленные стикеры и панель ввода" height="790" loading="lazy" src="assets/screens/messenger.webp" width="1200"/>
+<figcaption>Раздел «Мессенджер»</figcaption>
+</figure>
+</article>
+<article class="showcase rev reveal">
+<div class="copy">
+<span class="pill"><svg aria-hidden="true" class="i"><use href="#i-support"></use></svg>07 · Поддержка</span>
+<h3>Сообщение из приложения — прямо в Discord</h3>
+<p>Обращения приходят в Discord-ветку, ответы возвращаются в приложение.</p>
+<ul class="checklist">
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>График поддержки: <b>11:00–00:00 по Владивостоку</b> (UTC+10)</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Вне графика — авто-ответ, сообщение не теряется</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Статус сервера, время ВЛД и состояние Discord-бота в реальном времени</span></li>
+<li><svg aria-hidden="true" class="i"><use href="#i-check-circle"></use></svg><span>Адрес релея меняется прямо в приложении: «Сервер связи»</span></li>
+</ul>
+<div class="note">
+<svg aria-hidden="true" class="i"><use href="#i-info"></use></svg>
+<span>Релей уже встроен и запускается автоматически. .</span>
+</div>
+</div>
+<figure class="shot">
+<img alt="Раздел «Поддержка»: диалог с поддержкой, график 11:00–00:00 и адрес сервера связи" height="790" loading="lazy" src="assets/screens/support.webp" width="1200"/>
+<figcaption>Раздел «Поддержка»</figcaption>
+</figure>
+</article>
+<div class="duo">
+<article class="showcase reveal">
+<div class="copy">
+<span class="pill gold"><svg aria-hidden="true" class="i"><use href="#i-smile"></use></svg>Стикеры</span>
+<h3>Новогодние и свои</h3>
+<p>Встроенные и собственные стикеры.</p>
+</div>
+<figure class="shot">
+<img alt="Панель стикеров с новогодними стикерами и кнопкой создания своего" height="790" loading="lazy" src="assets/screens/stickers.webp" width="1200"/>
+<figcaption>Панель стикеров</figcaption>
+</figure>
+</article>
+<article class="showcase reveal" style="--d:.08s">
+<div class="copy">
+<span class="pill"><svg aria-hidden="true" class="i"><use href="#i-phone"></use></svg>Звонки</span>
+<h3>Вызов, таймер и гудки</h3>
+<p>Вызовы с таймером и гудками, без передачи голоса.</p>
+</div>
+<figure class="shot">
+<img alt="Оверлей активного звонка в мессенджере с аватаром, таймером и кнопкой завершения" height="790" loading="lazy" src="assets/screens/call.webp" width="1200"/>
+<figcaption>Активный звонок</figcaption>
+</figure>
+</article>
+</div>
+</div>
+</section>
+<!-- ГАЛЕРЕЯ -->
+<section id="gallery">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="kicker">Галерея</span>
+<h2>Как это выглядит</h2>
+<p>Нажми на скриншот, чтобы открыть его крупнее.</p>
+</div>
+<div class="gallery">
+<button class="g-item reveal" data-full="assets/screens/auth.webp" data-title="Вход в приложение — зимнее окно" type="button">
+<img alt="Зимнее окно входа KIN1 Visuals с гирляндой, снеговиком и подарками" height="790" loading="lazy" src="assets/screens/auth.webp" width="1200"/>
+<span class="g-cap"><span>Вход в приложение<small>Зимнее окно с гирляндой и подарками</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/home.webp" data-title="Обзор — статус системы" style="--d:.06s" type="button">
+<img alt="Главный экран «Обзор» с статусом системы, модулями и выбором акцента" height="790" loading="lazy" src="assets/screens/home.webp" width="1200"/>
+<span class="g-cap"><span>Обзор<small>Статус системы, модули и акцент</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/esp.webp" data-title="Визуалы — маркеры и трасса" type="button">
+<img alt="Раздел «Визуалы»: маркеры, трасса, состояние связи и горячие клавиши" height="790" loading="lazy" src="assets/screens/esp.webp" width="1200"/>
+<span class="g-cap"><span>Визуалы<small>Маркеры, трасса и горячие клавиши</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/render.webp" data-title="Оверлей — слои HUD и прозрачность" style="--d:.06s" type="button">
+<img alt="Раздел «Оверлей»: слои HUD, статус-строка, прозрачность, FOV и акцент" height="790" loading="lazy" src="assets/screens/render.webp" width="1200"/>
+<span class="g-cap"><span>Оверлей<small>Слои HUD, прозрачность и акцент</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/messenger.webp" data-title="Мессенджер — диалог и стикеры" type="button">
+<img alt="Мессенджер: диалог с friend_1, отправленные стикеры «Снеговик» и «Мишка»" height="790" loading="lazy" src="assets/screens/messenger.webp" width="1200"/>
+<span class="g-cap"><span>Мессенджер<small>Диалог, стикеры и статусы доставки</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/stickers.webp" data-title="Стикеры — встроенные и свои" style="--d:.06s" type="button">
+<img alt="Панель стикеров: Снеговик, Ёлка, Подарок, Снежинка, Дед Мороз, Звезда, Колокольчик, Свеча" height="790" loading="lazy" src="assets/screens/stickers.webp" width="1200"/>
+<span class="g-cap"><span>Стикеры<small>Восемь встроенных и кнопка «Создать стикер»</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/support.webp" data-title="Поддержка — чат и сервер связи" type="button">
+<img alt="Поддержка: переписка с поддержкой, статус Discord-бота и адрес сервера связи" height="790" loading="lazy" src="assets/screens/support.webp" width="1200"/>
+<span class="g-cap"><span>Поддержка<small>Чат, график 11:00–00:00 и сервер связи</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+<button class="g-item reveal" data-full="assets/screens/call.webp" data-title="Звонок — активный вызов" style="--d:.06s" type="button">
+<img alt="Оверлей активного звонка с аватаром, таймером 00:00 и кнопкой «Завершить»" height="790" loading="lazy" src="assets/screens/call.webp" width="1200"/>
+<span class="g-cap"><span>Звонок<small>Активный вызов с таймером и гудками</small></span><svg aria-hidden="true" class="i"><use href="#i-zoom"></use></svg></span>
+</button>
+</div>
+</div>
+</section>
+<!-- ЗАГРУЗКИ -->
+<section id="download">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="kicker">Загрузки</span>
+<h2>Скачать KIN1 Visuals 0.8.4</h2>
+<p>Установщик или portable-версия на GitHub Releases.</p>
+</div>
+<div class="dl-top">
+<article class="dl-card main reveal">
+<span class="dl-flag">Рекомендуется</span>
+<span class="dl-icon"><svg aria-hidden="true" class="i"><use href="#i-package"></use></svg></span>
+<h3>Установщик</h3>
+<div class="dl-file">KIN1_Visuals_Setup_0.8.4.exe</div>
+<p class="dl-desc">Установка в систему, ярлыки и деинсталлятор.</p>
+<div class="chips">
+<span class="chip"><svg aria-hidden="true" class="i"><use href="#i-monitor"></use></svg>Windows 10/11</span>
+<span class="chip">39.9 МБ</span>
+<span class="chip">v0.8.4</span>
+</div>
+<div class="dl-action">
+<a class="btn btn-primary btn-lg btn-block" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_Visuals_Setup_0.8.4.exe">
+<svg aria-hidden="true" class="i"><use href="#i-download"></use></svg>
                 Скачать установщик
               </a>
-              <p class="dl-note">Перед запуском можно сверить SHA-256 ниже.</p>
-            </div>
-          </article>
-
-          <article class="dl-card reveal" style="--d:.08s">
-            <span class="dl-icon ice"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></span>
-            <h3>Portable-версия</h3>
-            <div class="dl-file">kin1_visuals_0.8.4_portable.exe</div>
-            <p class="dl-desc">Один exe без установки. Настройки хранятся в профиле пользователя.</p>
-            <div class="chips">
-              <span class="chip"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg>Windows 10/11</span>
-              <span class="chip">44.5 МБ</span>
-              <span class="chip">v0.8.4</span>
-            </div>
-            <div class="dl-action">
-              <a class="btn btn-ice btn-lg btn-block" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_visuals_0.8.4_portable.exe" download>
-                <svg class="i" aria-hidden="true"><use href="#i-download"/></svg>
+<p class="dl-note">Перед запуском можно сверить SHA-256 ниже.</p>
+</div>
+</article>
+<article class="dl-card reveal" style="--d:.08s">
+<span class="dl-icon ice"><svg aria-hidden="true" class="i"><use href="#i-monitor"></use></svg></span>
+<h3>Portable-версия</h3>
+<div class="dl-file">kin1_visuals_0.8.4_portable.exe</div>
+<p class="dl-desc">Один exe без установки. Настройки хранятся в профиле пользователя.</p>
+<div class="chips">
+<span class="chip"><svg aria-hidden="true" class="i"><use href="#i-monitor"></use></svg>Windows 10/11</span>
+<span class="chip">44.5 МБ</span>
+<span class="chip">v0.8.4</span>
+</div>
+<div class="dl-action">
+<a class="btn btn-ice btn-lg btn-block" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_visuals_0.8.4_portable.exe">
+<svg aria-hidden="true" class="i"><use href="#i-download"></use></svg>
                 Скачать portable
               </a>
-              <p class="dl-note">Запуск без установки.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="dl-sub reveal">
-          <h3>Остальные файлы</h3>
-          <a href="https://github.com/G1ngurik/kin1-visuals/releases/latest" target="_blank" rel="noopener">
+<p class="dl-note">Запуск без установки.</p>
+</div>
+</article>
+</div>
+<div class="dl-sub reveal">
+<h3>Остальные файлы</h3>
+<a href="https://github.com/G1ngurik/kin1-visuals/releases/latest" rel="noopener" target="_blank">
             Все файлы на GitHub
-            <svg class="i" aria-hidden="true"><use href="#i-external"/></svg>
-          </a>
-        </div>
+            <svg aria-hidden="true" class="i"><use href="#i-external"></use></svg>
+</a>
+</div>
+<div class="dl-grid" style="grid-template-columns:1fr;max-width:640px;margin:0 auto">
 
-        <div class="dl-grid">
-          <a class="dl-small reveal" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_relay_bundle_0.8.4.zip" download>
-            <span class="dl-small-top">
-              <span class="dl-icon"><svg class="i" aria-hidden="true"><use href="#i-archive"/></svg></span>
-              <span><b>Набор для релея</b><small>kin1_relay_bundle_0.8.4.zip · 8.6 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>Отдельный сервер для ПК администратора. В обычном приложении он уже встроен.</p>
-          </a>
-          <a class="dl-small reveal" style="--d:.05s" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_relay_0.8.4.exe" download>
-            <span class="dl-small-top">
-              <span class="dl-icon ice"><svg class="i" aria-hidden="true"><use href="#i-server"/></svg></span>
-              <span><b>Релей отдельно</b><small>kin1_relay_0.8.4.exe · 8.9 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>Автономный сервер мессенджера и Discord.</p>
-          </a>
-          <a class="dl-small reveal" style="--d:.1s" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_Visuals_Uninstall.exe" download>
-            <span class="dl-small-top">
-              <span class="dl-icon ice"><svg class="i" aria-hidden="true"><use href="#i-trash"/></svg></span>
-              <span><b>Деинсталлятор</b><small>KIN1_Visuals_Uninstall.exe · 9.8 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>Удаляет файлы и следы установки.</p>
-          </a>
-          <a class="dl-small reveal" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_bot_icon.png" download>
-            <span class="dl-small-top">
-              <span class="dl-icon"><svg class="i" aria-hidden="true"><use href="#i-image"/></svg></span>
-              <span><b>Иконка Discord-бота</b><small>kin1_bot_icon.png · 0.1 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>PNG 512×512 для Discord-бота.</p>
-          </a>
-          <a class="dl-small reveal" style="--d:.05s" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_RELAY_README.md" download>
-            <span class="dl-small-top">
-              <span class="dl-icon"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></span>
-              <span><b>Инструкция по релею</b><small>KIN1_RELAY_README.md · 0.0 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>Настройка Discord-бота и конфигурации.</p>
-          </a>
-          <a class="dl-small reveal" style="--d:.1s" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_source_0.8.4.zip" download>
-            <span class="dl-small-top">
-              <span class="dl-icon ice"><svg class="i" aria-hidden="true"><use href="#i-archive"/></svg></span>
-              <span><b>Исходники 0.8.4</b><small>kin1_source_0.8.4.zip · 0.4 МБ</small></span>
-              <span class="go"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></span>
-            </span>
-            <p>Код приложения, релея и скрипты сборки.</p>
-          </a>
-        </div>
 
-        <details class="checks reveal">
-          <summary>Контрольные суммы SHA-256</summary>
-          <div class="checks-body">
-            <p>Проверка: <code>Get-FileHash .\имя_файла.exe -Algorithm SHA256</code>.</p>
-            <div class="hash-row"><span class="fname">KIN1_Visuals_Setup_0.8.4.exe</span><code>f42b899d4bdea7f27f429e3743867db2d6886db131516ac220ad6a9cdfce3de5</code><button class="copy-btn" type="button" data-copy="f42b899d4bdea7f27f429e3743867db2d6886db131516ac220ad6a9cdfce3de5" aria-label="Скопировать SHA-256 файла KIN1_Visuals_Setup_0.8.4.exe"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">kin1_visuals_0.8.4_portable.exe</span><code>a56c47312c0470fbcda0b4c866574ffc27e7e72d1c76a8762ef35341df4e84d9</code><button class="copy-btn" type="button" data-copy="a56c47312c0470fbcda0b4c866574ffc27e7e72d1c76a8762ef35341df4e84d9" aria-label="Скопировать SHA-256 файла kin1_visuals_0.8.4_portable.exe"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">kin1_relay_bundle_0.8.4.zip</span><code>ab779cc40e029cbfad80703ce53174f20ebb34f9497452c981f89e7d2f7d9158</code><button class="copy-btn" type="button" data-copy="ab779cc40e029cbfad80703ce53174f20ebb34f9497452c981f89e7d2f7d9158" aria-label="Скопировать SHA-256 файла kin1_relay_bundle_0.8.4.zip"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">kin1_relay_0.8.4.exe</span><code>7afce74baebe962a016333352f6d817596dafbf6da02b453146e424bc5231d32</code><button class="copy-btn" type="button" data-copy="7afce74baebe962a016333352f6d817596dafbf6da02b453146e424bc5231d32" aria-label="Скопировать SHA-256 файла kin1_relay_0.8.4.exe"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">KIN1_Visuals_Uninstall.exe</span><code>bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4</code><button class="copy-btn" type="button" data-copy="bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4" aria-label="Скопировать SHA-256 файла KIN1_Visuals_Uninstall.exe"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">kin1_bot_icon.png</span><code>f7876f4045c1906ddaff901da0b132726f4126e3d668ffacd78313fd799eddb5</code><button class="copy-btn" type="button" data-copy="f7876f4045c1906ddaff901da0b132726f4126e3d668ffacd78313fd799eddb5" aria-label="Скопировать SHA-256 файла kin1_bot_icon.png"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">KIN1_RELAY_README.md</span><code>db33c1bb89c7e359be1278c2a24eb33472e38e73bd94454d70b2759dabab8097</code><button class="copy-btn" type="button" data-copy="db33c1bb89c7e359be1278c2a24eb33472e38e73bd94454d70b2759dabab8097" aria-label="Скопировать SHA-256 файла KIN1_RELAY_README.md"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-            <div class="hash-row"><span class="fname">kin1_source_0.8.4.zip</span><code>157ce611720ff8c1186e0026146626815060854b11fb1aa97261e96d3f1672bf</code><button class="copy-btn" type="button" data-copy="157ce611720ff8c1186e0026146626815060854b11fb1aa97261e96d3f1672bf" aria-label="Скопировать SHA-256 файла kin1_source_0.8.4.zip"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span class="copy-label">Копировать</span></button></div>
-          </div>
-        </details>
-      </div>
-    </section>
+<a class="dl-small reveal" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_Visuals_Uninstall.exe" style="--d:.1s">
+<span class="dl-small-top">
+<span class="dl-icon ice"><svg aria-hidden="true" class="i"><use href="#i-trash"></use></svg></span>
+<span><b>Деинсталлятор</b><small>KIN1_Visuals_Uninstall.exe · 10 МБ</small></span>
+<span class="go"><svg aria-hidden="true" class="i"><use href="#i-download"></use></svg></span>
+</span>
+<p>Удаляет установленную версию и следы установки.</p>
+</a>
 
-    <!-- ПОМОЩЬ -->
-    <section id="help">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="kicker">Помощь</span>
-          <h2>Установка и частые вопросы</h2>
-          <p>Коротко о том, как начать, и ответы на то, что спрашивают чаще всего.</p>
-        </div>
-        <div class="help-grid">
-          <div class="help-col reveal">
-            <h3>Как начать за 4 шага</h3>
-            <div class="step">
-              <span class="step-n">1</span>
-              <div>
-                <b>Скачай и запусти установщик</b>
-                <p>Открой <code>KIN1_Visuals_Setup_0.8.4.exe</code>.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step-n">2</span>
-              <div>
-                <b>Зарегистрируй аккаунт</b>
-                <p>Аккаунт хранится локально.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step-n">3</span>
-              <div>
-                <b>Запусти CS2</b>
-                <p>Запусти игру и дождись подключения.</p>
-              </div>
-            </div>
-            <div class="step">
-              <span class="step-n">4</span>
-              <div>
-                <b>Настрой под себя</b>
-                <p>Настрой разделы «Визуалы», «Оверлей» и «Клавиши».</p>
-              </div>
-            </div>
-            <div class="req">
-              <span class="chip"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg>Windows 10/11 x64</span>
-              <span class="chip"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg>Counter-Strike 2</span>
-              <span class="chip"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Интернет — для мессенджера и поддержки</span>
-            </div>
-          </div>
 
-          <div class="help-col reveal" style="--d:.08s">
-            <h3>Частые вопросы</h3>
-            <details class="faq-item" open>
-              <summary>Почему Windows или антивирус предупреждают о файле?</summary>
-              <div class="faq-body">Платная подпись не используется. Сверь SHA-256 файла перед запуском.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Мессенджер и поддержка работают без Python?</summary>
-              <div class="faq-body">Да. Релей встроен в приложение и запускается сам. Отдельный сервер нужен только для общей сети между разными ПК.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Когда поддержка отвечает онлайн?</summary>
-              <div class="faq-body">Ежедневно 11:00–00:00 по Владивостоку. Вне графика сообщения сохраняются.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Голосовые звонки действительно передают звук?</summary>
-              <div class="faq-body">Нет. В 0.8.4 работает только сигнализация вызова.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Как подключить свой Discord-бот?</summary>
-              <div class="faq-body">Укажи токен и ID канала в <code>kin1_relay.json</code> рядом с exe или в профиле пользователя. Шаги — в инструкции выше.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Где хранятся аккаунты и переписка?</summary>
-              <div class="faq-body">В <code>%LOCALAPPDATA%\KIN1 Visuals</code>. История отдельно для каждого аккаунта.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Можно ли запустить релей на своём сервере?</summary>
-              <div class="faq-body">Да: запусти набор релея на сервере и укажи его адрес в «Сервер связи».</div>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
 
-  <!-- ПОДВАЛ -->
-  <footer>
-    <div class="wrap">
-      <div class="foot-grid">
-        <div class="foot-brand">
-          <a class="brand" href="#top" aria-label="KIN1 Visuals — наверх">
-            <img src="assets/img/logo.png" alt="" width="40" height="40">
-            <span class="brand-name"><b>KIN1</b><small>Visuals</small></span>
-          </a>
-          <p>Внешние визуалы для CS2 в зимнем оформлении: ESP, оверлей HUD, мессенджер и поддержка через Discord. Версия 0.8.4.</p>
-        </div>
-        <div class="foot-col">
-          <h4>Разделы</h4>
-          <a href="#features">Возможности</a>
-          <a href="#new">Что нового в 0.8.4</a>
-          <a href="#gallery">Галерея</a>
-          <a href="#download">Скачать</a>
-          <a href="#help">Помощь</a>
-        </div>
-        <div class="foot-col">
-          <h4>Проект</h4>
-          <a href="https://github.com/G1ngurik/kin1-visuals" target="_blank" rel="noopener">Исходники на GitHub <svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-          <a href="https://github.com/G1ngurik/kin1-visuals/releases/latest" target="_blank" rel="noopener">Все релизы <svg class="i" aria-hidden="true"><use href="#i-external"/></svg></a>
-          <a href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/KIN1_RELAY_README.md" download>Инструкция по релею</a>
-          <a href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.8.4/kin1_bot_icon.png" download>Иконка Discord-бота</a>
-        </div>
-      </div>
-      <div class="foot-bottom">
-        <span>© <span id="year">2026</span> KIN1 Visuals · Версия 0.8.4 «Зимнее издание»</span>
-        <span class="disclaimer">KIN1 Visuals — сторонний проект, не связанный с Valve и Discord. Использование визуалов может нарушать правила игры — используй на свой страх и риск.</span>
-      </div>
-    </div>
-  </footer>
+</div>
+<details class="checks reveal">
+<summary>Контрольные суммы SHA-256</summary>
+<div class="checks-body">
+<p>Проверка: Get-FileHash .\имя_файла.exe -Algorithm SHA256</p>
+<div class="hash-row"><span class="fname">KIN1_Visuals_Setup_0.8.4.exe</span><code>5b6ec55f5f5f5d12d241312bf0680dff2d631d5bc1cff15757807e793bd2f620</code><button aria-label="Скопировать SHA-256 файла KIN1_Visuals_Setup_0.8.4.exe" class="copy-btn" data-copy="5b6ec55f5f5f5d12d241312bf0680dff2d631d5bc1cff15757807e793bd2f620" type="button"><svg aria-hidden="true" class="i"><use href="#i-copy"></use></svg><span class="copy-label">Копировать</span></button></div>
+<div class="hash-row"><span class="fname">kin1_visuals_0.8.4_portable.exe</span><code>5ae7ede930f870fe6007a774f7b8b672a0fab7510fb1a1951ea69d50899ebd4d</code><button aria-label="Скопировать SHA-256 файла kin1_visuals_0.8.4_portable.exe" class="copy-btn" data-copy="5ae7ede930f870fe6007a774f7b8b672a0fab7510fb1a1951ea69d50899ebd4d" type="button"><svg aria-hidden="true" class="i"><use href="#i-copy"></use></svg><span class="copy-label">Копировать</span></button></div>
 
-  <!-- ЛАЙТБОКС -->
-  <dialog class="lightbox" id="lightbox" aria-label="Просмотр скриншота">
-    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Закрыть">
-      <svg class="i" aria-hidden="true"><use href="#i-x"/></svg>
-    </button>
-    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Предыдущий скриншот">
-      <svg class="i" aria-hidden="true"><use href="#i-chev-left"/></svg>
-    </button>
-    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Следующий скриншот">
-      <svg class="i" aria-hidden="true"><use href="#i-chev-right"/></svg>
-    </button>
-    <figure class="lb-figure">
-      <img class="lb-img" id="lbImg" src="assets/screens/home.webp" alt="" width="1200" height="790">
-      <figcaption class="lb-cap" id="lbCap"></figcaption>
-    </figure>
-  </dialog>
 
-  <script src="js/main.js" defer></script>
+<div class="hash-row"><span class="fname">KIN1_Visuals_Uninstall.exe</span><code>bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4</code><button aria-label="Скопировать SHA-256 файла KIN1_Visuals_Uninstall.exe" class="copy-btn" data-copy="bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4" type="button"><svg aria-hidden="true" class="i"><use href="#i-copy"></use></svg><span class="copy-label">Копировать</span></button></div>
+
+
+
+</div>
+</details>
+</div>
+</section>
+<!-- ПОМОЩЬ -->
+<section id="help">
+<div class="wrap">
+<div class="section-head reveal">
+<span class="kicker">Помощь</span>
+<h2>Установка и частые вопросы</h2>
+<p>Коротко о том, как начать, и ответы на то, что спрашивают чаще всего.</p>
+</div>
+<div class="help-grid">
+<div class="help-col reveal">
+<h3>Как начать за 4 шага</h3>
+<div class="step">
+<span class="step-n">1</span>
+<div>
+<b>Скачай и запусти установщик</b>
+<p>Открой <code>KIN1_Visuals_Setup_0.8.4.exe</code>.</p>
+</div>
+</div>
+<div class="step">
+<span class="step-n">2</span>
+<div>
+<b>Зарегистрируй аккаунт</b>
+<p>Аккаунт хранится локально.</p>
+</div>
+</div>
+<div class="step">
+<span class="step-n">3</span>
+<div>
+<b>Запусти CS2</b>
+<p>Запусти игру и дождись подключения.</p>
+</div>
+</div>
+<div class="step">
+<span class="step-n">4</span>
+<div>
+<b>Настрой под себя</b>
+<p>Настрой разделы «Визуалы», «Оверлей» и «Клавиши».</p>
+</div>
+</div>
+<div class="req">
+<span class="chip"><svg aria-hidden="true" class="i"><use href="#i-monitor"></use></svg>Windows 10/11 x64</span>
+<span class="chip"><svg aria-hidden="true" class="i"><use href="#i-target"></use></svg>Counter-Strike 2</span>
+<span class="chip"><svg aria-hidden="true" class="i"><use href="#i-chat"></use></svg>Интернет — для мессенджера и поддержки</span>
+</div>
+</div>
+<div class="help-col reveal" style="--d:.08s">
+<h3>Частые вопросы</h3>
+<details class="faq-item" open="">
+<summary>Почему Windows или антивирус предупреждают о файле?</summary>
+<div class="faq-body">Платная подпись не используется. Сверь SHA-256 файла перед запуском.</div>
+</details>
+<details class="faq-item">
+<summary>Нужно отдельно запускать релей?</summary>
+<div class="faq-body">Нет. Он встроен в приложение и запускается автоматически.</div>
+</details>
+<details class="faq-item">
+<summary>Когда поддержка отвечает онлайн?</summary>
+<div class="faq-body">Ежедневно 11:00–00:00 по Владивостоку. Вне графика сообщения сохраняются.</div>
+</details>
+<details class="faq-item">
+<summary>Голосовые звонки действительно передают звук?</summary>
+<div class="faq-body">Нет. В 0.8.4 работает только сигнализация вызова.</div>
+</details>
+
+<details class="faq-item">
+<summary>Где хранятся аккаунты и переписка?</summary>
+<div class="faq-body">В <code>%LOCALAPPDATA%\KIN1 Visuals</code>. История отдельно для каждого аккаунта.</div>
+</details>
+<details class="faq-item">
+<summary>Можно ли запустить релей на своём сервере?</summary>
+<div class="faq-body">Да: запусти набор релея на сервере и укажи его адрес в «Сервер связи».</div>
+</details>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ПОДВАЛ -->
+<footer>
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand">
+<a aria-label="KIN1 Visuals — наверх" class="brand" href="#top">
+<img alt="" height="40" src="assets/img/logo.png" width="40"/>
+<span class="brand-name"><b>KIN1</b><small>Visuals</small></span>
+</a>
+<p>Внешние визуалы для CS2 в зимнем оформлении: ESP, оверлей HUD, мессенджер и поддержка через Discord. Версия 0.8.4.</p>
+</div>
+<div class="foot-col">
+<h4>Разделы</h4>
+<a href="#features">Возможности</a>
+<a href="#new">Что нового в 0.8.4</a>
+<a href="#gallery">Галерея</a>
+<a href="#download">Скачать</a>
+<a href="#help">Помощь</a>
+</div>
+<div class="foot-col">
+<h4>Проект</h4>
+<a href="https://github.com/G1ngurik/kin1-visuals" rel="noopener" target="_blank">GitHub проекта</a>
+<a href="https://github.com/G1ngurik/kin1-visuals/releases/latest" rel="noopener" target="_blank">Все релизы <svg aria-hidden="true" class="i"><use href="#i-external"></use></svg></a>
+
+
+</div>
+</div>
+<div class="foot-bottom">
+<span>© <span id="year">2026</span> KIN1 Visuals · Версия 0.8.4 «Зимнее издание»</span>
+<span class="disclaimer">KIN1 Visuals — сторонний проект, не связанный с Valve и Discord. Использование визуалов может нарушать правила игры — используй на свой страх и риск.</span>
+</div>
+</div>
+</footer>
+<!-- ЛАЙТБОКС -->
+<dialog aria-label="Просмотр скриншота" class="lightbox" id="lightbox">
+<button aria-label="Закрыть" class="lb-btn lb-close" id="lbClose" type="button">
+<svg aria-hidden="true" class="i"><use href="#i-x"></use></svg>
+</button>
+<button aria-label="Предыдущий скриншот" class="lb-btn lb-prev" id="lbPrev" type="button">
+<svg aria-hidden="true" class="i"><use href="#i-chev-left"></use></svg>
+</button>
+<button aria-label="Следующий скриншот" class="lb-btn lb-next" id="lbNext" type="button">
+<svg aria-hidden="true" class="i"><use href="#i-chev-right"></use></svg>
+</button>
+<figure class="lb-figure">
+<img alt="" class="lb-img" height="790" id="lbImg" src="assets/screens/home.webp" width="1200"/>
+<figcaption class="lb-cap" id="lbCap"></figcaption>
+</figure>
+</dialog>
+<script defer="" src="js/main.js"></script>
 </body>
 </html>
