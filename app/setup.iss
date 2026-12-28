@@ -1,7 +1,7 @@
 [Setup]
 AppId={{8B7F2C9A-4D3B-4E1A-9F5E-7A1B2C3D4E5F}
 AppName=KIN1 Visuals
-AppVersion=0.8.1
+AppVersion=0.8.4
 AppPublisher=KIN1
 AppPublisherURL=https://t.me/erafox
 DefaultDirName={autopf}\KIN1 Visuals

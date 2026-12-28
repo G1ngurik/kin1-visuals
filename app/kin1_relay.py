@@ -1,4 +1,4 @@
-# kin1 relay — сервер мессенджера и поддержки kin1 visuals 0.8.1
+# kin1 relay — сервер мессенджера и поддержки kin1 visuals 0.8.4
 #
 # Запуск:   python kin1_relay.py            (порт 8765, конфиг kin1_relay.json)
 # Проверка: python kin1_relay.py --check-discord
@@ -26,7 +26,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-RELAY_VERSION = "0.8.1"
+RELAY_VERSION = "0.8.4"
 VLAT = timezone(timedelta(hours=10))
 SUPPORT_START = 11
 SUPPORT_END = 24
@@ -205,7 +205,7 @@ class DiscordREST:
         if params:
             url += "?" + urllib.parse.urlencode(params)
         data = json.dumps(payload).encode("utf-8") if payload is not None else None
-        headers = {"Authorization": f"Bot {self.token}", "User-Agent": "kin1-relay/0.8.1",
+        headers = {"Authorization": f"Bot {self.token}", "User-Agent": "kin1-relay/0.8.4",
                    "Content-Type": "application/json"}
         for attempt in range(3):
             req = urllib.request.Request(url, data=data, headers=headers, method=method)

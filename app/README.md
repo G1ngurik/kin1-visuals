@@ -1,4 +1,4 @@
-# Исходники KIN1 Visuals 0.8.1
+# Исходники KIN1 Visuals 0.8.4
 
 Приложение собирается с вложенными `kin1_relay.exe` и `kin1_relay.json`.
 
