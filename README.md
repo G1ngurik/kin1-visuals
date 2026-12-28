@@ -1,27 +1,21 @@
-# KIN1 Visuals 0.8.1
+# KIN1 Visuals 0.8.4
 
 Официальный сайт: https://g1ngurik.github.io/kin1-visuals/
 
-## Загрузки
+Релиз: https://github.com/G1ngurik/kin1-visuals/releases/tag/v0.8.4
 
-Файлы находятся в [Releases](https://github.com/G1ngurik/kin1-visuals/releases/latest):
+## Файлы релиза
 
-- `KIN1_Visuals_Setup_0.8.1.exe` — установщик
-- `kin1_visuals_0.8.1_portable.exe` — portable-версия
-- `kin1_relay_bundle_0.8.1.zip` — отдельный комплект релея
-- `kin1_relay_0.8.1.exe` — релей отдельно
+- `KIN1_Visuals_Setup_0.8.4.exe` — установщик
+- `kin1_visuals_0.8.4_portable.exe` — portable-версия
+- `kin1_relay_bundle_0.8.4.zip` — комплект отдельного релея
+- `kin1_relay_0.8.4.exe` — релей отдельно
 - `KIN1_Visuals_Uninstall.exe` — деинсталлятор
 - `kin1_bot_icon.png` — иконка бота
-- `KIN1_RELAY_README.md` — инструкция по релею
-- `kin1_source_0.8.1.zip` — исходники
+- `KIN1_RELAY_README.md` — инструкция
+- `kin1_source_0.8.4.zip` — исходники
 
-`kin1_relay.exe` и шаблон `kin1_relay.json` встроены в приложение. Локальный релей запускается автоматически и останавливается при выходе.
+- `index.html`, `css/`, `js/`, `assets/` — сайт GitHub Pages
+- `app/` — исходники приложения и релея
 
-## Структура репозитория
-
-- `index.html`, `css/`, `js/`, `assets/` — статический сайт GitHub Pages.
-- `app/` — исходники приложения, релея и скрипты сборки.
-
-Токены Discord в репозиторий не публикуются. Настройки релея находятся в `kin1_relay.json`.
-
-KIN1 Visuals — сторонний проект, не связанный с Valve и Discord. Использование визуалов может нарушать правила игры.
+Токены Discord в публичных файлах не публикуются. KIN1 Visuals — сторонний проект, не связанный с Valve и Discord. Использование визуалов может нарушать правила игры.
