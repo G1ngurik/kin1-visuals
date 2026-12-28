@@ -1,158 +1,110 @@
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>KIN1 Visuals 0.9 — Major Update</title>
-<meta content="KIN1 Visuals 0.9: реальный инжект, ESP 2.0, Bhop, эффекты и встроенный релей. Скачать для Windows 10/11." name="description"/>
-<meta content="#07101c" name="theme-color"/>
-<meta content="website" property="og:type"/>
-<meta content="KIN1 Visuals 0.9 — Major Update" property="og:title"/>
-<meta content="Real Inject · ESP 2.0 · Bhop · Custom Setup" property="og:description"/>
-<meta content="https://g1ngurik.github.io/kin1-visuals/" property="og:url"/>
-<meta content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png" property="og:image"/>
-<link href="assets/img/favicon-64.png" rel="icon" type="image/png"/>
-<link href="assets/fonts/fonts.css" rel="stylesheet"/>
-<link href="css/style.css" rel="stylesheet"/>
-<script>document.documentElement.classList.add('js');</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIN1 Visuals 1.0 — Obsidian Edition</title>
+  <meta name="description" content="KIN1 Visuals 1.0: новый дизайн, исправленный ESP, aimbot, стрейфы, SkinChanger и полностью внутренний релей.">
+  <meta name="theme-color" content="#0b1018">
+  <meta property="og:title" content="KIN1 Visuals 1.0 — Obsidian Edition">
+  <meta property="og:description" content="Новый интерфейс. Новый ESP. Aim, стрейфы и скины.">
+  <meta property="og:image" content="https://g1ngurik.github.io/kin1-visuals/assets/img/og.png">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/obsidian.css">
 </head>
-<body class="v09">
-<canvas aria-hidden="true" id="snow"></canvas>
-<div aria-hidden="true" class="cursor-glow" id="cursorGlow"></div>
-<a class="skip-link" href="#main">К содержанию</a>
-<header class="topbar" id="topbar">
-<div class="wrap nav-inner">
-<a aria-label="KIN1 Visuals" class="brand" href="#top">
-<img alt="" height="40" src="assets/img/logo.png" width="40"/>
-<span class="brand-name"><b>KIN1</b><small>Visuals · 0.9</small></span>
-</a>
-<nav aria-label="Навигация" class="nav">
-<a href="#features">0.9</a>
-<a href="#inject">Инжект</a>
-<a href="#gallery">Кадры</a>
-<a href="#download">Скачать</a>
-</nav>
-<a class="btn btn-primary btn-sm" href="#download">Скачать 0.9</a>
-<button aria-expanded="false" aria-label="Открыть меню" class="nav-toggle" id="navToggle" type="button">☰</button>
-</div>
-</header>
-<main id="main">
-<section class="hero v09-hero" id="top">
-<div aria-hidden="true" class="hero-aurora a1"></div>
-<div aria-hidden="true" class="hero-aurora a2"></div>
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<span class="eyebrow"><i class="dot-live"></i>MAJOR UPDATE · 0.9</span>
-<h1>KIN1<br/><span class="grad">Visuals</span></h1>
-<p class="hero-lead">Реальный инжект, новый ESP и bhop. Релей встроен — открывай и пользуйся.</p>
-<div class="hero-actions">
-<a class="btn btn-primary btn-lg magnetic" href="#download">Скачать Major 0.9</a>
-<a class="btn btn-ghost btn-lg magnetic" href="#features">Что нового</a>
-</div>
-<div class="hero-meta">
-<span>Windows 10/11</span><span>Без ручной настройки релея</span><span>Закрытый код</span>
-</div>
-</div>
-<div class="hero-art">
-<div aria-label="Предпросмотр разделов" class="preview-tabs" role="group">
-<button class="active" data-img="assets/screens/home.webp" data-screen="" type="button">Обзор</button>
-<button data-img="assets/screens/esp09.webp" data-screen="" type="button">ESP 2.0</button>
-<button data-img="assets/screens/about09.webp" data-screen="" type="button">Инфо · 0.9</button>
-</div>
-<div class="hero-shot tilt-shot" id="tiltShot">
-<img alt="KIN1 Visuals 0.9" fetchpriority="high" height="790" id="previewImage" src="assets/screens/home.webp" width="1200"/>
-</div>
-<div class="major-float"><b>0.9</b><span>MAJOR</span></div>
-</div>
-</div>
-<div class="wrap stats v09-stats">
-<div class="stat"><b>LoadLibraryW</b><span>реальная загрузка DLL</span></div>
-<div class="stat"><b>F3</b><span>bhop · держи Space</span></div>
-<div class="stat"><b>ESP 2.0</b><span>дистанция, заливка, свечение</span></div>
-<div class="stat"><b>Auto</b><span>релей внутри приложения</span></div>
-</div>
-</section>
-<div aria-hidden="true" class="ticker"><div class="ticker-track"><div class="ticker-group"><span>REAL INJECT</span><span>ESP 2.0</span><span>BHOP</span><span>MAJOR 0.9</span><span>CUSTOM SETUP</span><span>FX &amp; MOTION</span><span>BUILT-IN RELAY</span></div><div class="ticker-group"><span>REAL INJECT</span><span>ESP 2.0</span><span>BHOP</span><span>MAJOR 0.9</span><span>CUSTOM SETUP</span><span>FX &amp; MOTION</span><span>BUILT-IN RELAY</span></div></div></div>
-<section id="features">
-<div class="wrap">
-<div class="section-head reveal"><span class="kicker">Major 0.9</span><h2>Шесть изменений. Без воды.</h2></div>
-<div class="features v09-features">
-<article class="feature reveal"><span class="feature-num">01</span><h3>Реальный инжект</h3><p>Загрузка DLL через LoadLibraryW и проверка модуля в процессе.</p></article>
-<article class="feature reveal"><span class="feature-num">02</span><h3>ESP 2.0</h3><p>Заливка, дистанция, плавное затухание и свечение ближних целей.</p></article>
-<article class="feature reveal"><span class="feature-num">03</span><h3>Bhop</h3><p>F3 — включение. В CS2 держи Space для повторных прыжков.</p></article>
-<article class="feature reveal"><span class="feature-num">04</span><h3>Motion &amp; FX</h3><p>Плавные переходы, анимированные панели, свечение и живой фон.</p></article>
-<article class="feature reveal"><span class="feature-num">05</span><h3>Custom Setup</h3><p>Новый фирменный установщик с собственным оформлением 0.9.</p></article>
-<article class="feature reveal soon"><span class="feature-num">06</span><h3>Мессенджер · скоро</h3><p>Отключён и убран из меню. Перенесён в «Инфо» до следующего этапа.</p></article>
-</div>
-</div>
-</section>
-<section id="inject">
-<div class="wrap">
-<div class="section-head reveal"><span class="kicker">Без фейкового прогресса</span><h2>Инжект показывает только реальный результат</h2><p>Нет игры или нет доступа — приложение честно покажет причину. Можно повторить попытку или войти в режим обзора.</p></div>
-<div class="flow-grid">
-<div class="flow-step reveal"><b>01</b><span>Поиск реального процесса</span></div>
-<div class="flow-step reveal"><b>02</b><span>Загрузка встроенной DLL</span></div>
-<div class="flow-step reveal"><b>03</b><span>Проверка модуля и запуск оверлея</span></div>
-</div>
-<div class="tip-strip reveal">Свой модуль тоже можно выбрать в приложении: «Инфо» → «DLL-модуль».</div>
-</div>
-</section>
-<section id="gallery">
-<div class="wrap">
-<div class="section-head reveal"><span class="kicker">Интерфейс 0.9</span><h2>Кадры из новой сборки</h2><p>Нажми на изображение, чтобы рассмотреть.</p></div>
-<div class="gallery v09-gallery">
-<button class="g-item reveal" data-full="assets/screens/esp09.webp" data-title="ESP 2.0 — новые параметры" type="button"><img alt="ESP 2.0" loading="lazy" src="assets/screens/esp09.webp"/><span class="g-cap">ESP 2.0</span></button>
-<button class="g-item reveal" data-full="assets/screens/about09.webp" data-title="Инфо — мессенджер скоро, DLL-модуль" type="button"><img alt="Информация 0.9" loading="lazy" src="assets/screens/about09.webp"/><span class="g-cap">Инфо · 0.9</span></button>
-<button class="g-item reveal" data-full="assets/screens/home.webp" data-title="Обновлённое главное окно" type="button"><img alt="Обзор 0.9" loading="lazy" src="assets/screens/home.webp"/><span class="g-cap">Обзор</span></button>
-</div>
-</div>
-</section>
-<section id="download">
-<div class="wrap">
-<div class="section-head reveal"><span class="kicker">Загрузка</span><h2>KIN1 Visuals 0.9</h2><p>Один установщик или portable. Релей и конфигурация уже внутри.</p></div>
-<div class="dl-top">
-<article class="dl-card main reveal">
-<span class="dl-flag">Рекомендуется</span><h3>Custom Setup 0.9</h3>
-<div class="dl-file">KIN1_Visuals_Setup_0.9.exe</div>
-<p class="dl-desc">Фирменный установщик, ярлык и чистая установка в систему.</p>
-<div class="chips"><span class="chip">Windows 10/11</span><span class="chip">40.0 МБ</span><span class="chip">v0.9</span></div>
-<div class="dl-action"><a class="btn btn-primary btn-lg btn-block magnetic" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.9/KIN1_Visuals_Setup_0.9.exe">Скачать установщик</a></div>
-</article>
-<article class="dl-card reveal">
-<h3>Portable 0.9</h3><div class="dl-file">kin1_visuals_0.9_portable.exe</div>
-<p class="dl-desc">Один файл, запуск без установки. Всё необходимое уже внутри.</p>
-<div class="chips"><span class="chip">Windows 10/11</span><span class="chip">44.5 МБ</span><span class="chip">v0.9</span></div>
-<div class="dl-action"><a class="btn btn-ice btn-lg btn-block magnetic" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.9/kin1_visuals_0.9_portable.exe">Скачать portable</a></div>
-</article>
-</div>
-<div class="dl-grid" style="grid-template-columns:1fr;max-width:640px;margin:0 auto">
-<a class="dl-small" download="" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v0.9/KIN1_Visuals_Uninstall.exe"><span class="dl-small-top"><b>Деинсталлятор</b><small>KIN1_Visuals_Uninstall.exe · 10 МБ</small></span><p>Удаляет установленную версию и следы установки.</p></a>
-</div>
-<details class="checks reveal"><summary>SHA-256</summary><div class="checks-body"><p>Проверка: Get-FileHash .\имя_файла.exe -Algorithm SHA256</p>
-<div class="hash-row"><span class="fname">KIN1_Visuals_Setup_0.9.exe</span><code>d26147cd34966323e94aeed6df06826e47f52fa869e8b3e051349afc2c81a872</code><button aria-label="Скопировать SHA-256 файла KIN1_Visuals_Setup_0.9.exe" class="copy-btn" data-copy="d26147cd34966323e94aeed6df06826e47f52fa869e8b3e051349afc2c81a872" type="button"><span class="copy-label">Копировать</span></button></div>
-<div class="hash-row"><span class="fname">kin1_visuals_0.9_portable.exe</span><code>b8f5cc196305cd577c848df85e2c25d1f5d9107990ae00ecab571c4cbaba0d65</code><button aria-label="Скопировать SHA-256 файла kin1_visuals_0.9_portable.exe" class="copy-btn" data-copy="b8f5cc196305cd577c848df85e2c25d1f5d9107990ae00ecab571c4cbaba0d65" type="button"><span class="copy-label">Копировать</span></button></div>
-<div class="hash-row"><span class="fname">KIN1_Visuals_Uninstall.exe</span><code>bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4</code><button aria-label="Скопировать SHA-256 файла KIN1_Visuals_Uninstall.exe" class="copy-btn" data-copy="bbf6d1f1709b56fccb09d1d931ad681ffa5e7d98c4d32802982284ce8404b2b4" type="button"><span class="copy-label">Копировать</span></button></div>
-</div></details>
-</div>
-</section>
-<section class="faq-short" id="faq">
-<div class="wrap narrow"><div class="section-head"><span class="kicker">Важно</span><h2>Коротко</h2></div>
-<details class="faq-item" open=""><summary>Нужно скачивать или запускать релей отдельно?</summary><div class="faq-body">Нет. Он внутри приложения и работает автоматически.</div></details>
-<details class="faq-item"><summary>Почему инжект может не пройти?</summary><div class="faq-body">CS2 не запущена, недостаточно прав или система защиты блокирует загрузку. Приложение покажет конкретную причину.</div></details>
-<details class="faq-item"><summary>Где мессенджер?</summary><div class="faq-body">Временно отключён. Статус «Скоро» находится в разделе «Инфо».</div></details>
-</div>
-</section>
-</main>
-<footer><div class="wrap foot-bottom"><span>© 2026 KIN1 Visuals · 0.9</span><span>GitHub: <a href="https://github.com/G1ngurik/kin1-visuals" rel="noopener" target="_blank">G1ngurik/kin1-visuals</a></span><span>Сторонний проект. Используй на свой страх и риск.</span></div></footer>
-<dialog aria-label="Просмотр изображения" class="lightbox" id="lightbox">
-<img alt="" id="lbImg" src="assets/screens/home.webp"/>
-<div id="lbCap"></div>
-<button aria-label="Закрыть" id="lbClose" type="button">×</button>
-<button aria-label="Предыдущий" id="lbPrev" type="button">‹</button>
-<button aria-label="Следующий" id="lbNext" type="button">›</button>
-</dialog>
-<script src="js/main.js"></script>
-<script src="js/fx09.js"></script>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="top" id="topbar">
+    <a class="brand" href="#top"><img src="assets/img/logo.png" alt=""><span><b>KIN1</b><small>OBSIDIAN · 1.0</small></span></a>
+    <nav id="nav" aria-label="Разделы"><a href="#features">Функции</a><a href="#studio">Студия</a><a href="#setup">Setup</a><a href="#screens">Кадры</a></nav>
+    <a class="top-cta" href="#download">Скачать 1.0</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-label="Меню">≡</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span>НОВАЯ ЛИНЕЙКА · 1.0</div>
+        <h1>KIN1<br><em>Obsidian</em></h1>
+        <p>Дизайн с нуля. Исправленный движок визуалов. Aim, стрейфы и скины — в одном приложении.</p>
+        <div class="actions"><a class="btn gold" href="#download">Скачать 1.0</a><a class="btn dark" href="#studio">Попробовать демо</a></div>
+        <div class="micro"><span>Windows 10/11</span><span>Релей внутри процесса</span><span>Без relay-файлов</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit" aria-hidden="true"></div>
+        <div class="window-card" id="heroCard">
+          <div class="window-top"><i></i><i></i><i></i><span>KIN1 · OBSIDIAN</span><b>1.0</b></div>
+          <img src="assets/screens/home10.webp" alt="Новый интерфейс KIN1 Visuals 1.0" width="1240" height="800" fetchpriority="high">
+        </div>
+        <div class="floating-chip"><b>0</b><span>отдельных файлов<br>для релея</span></div>
+      </div>
+    </section>
+
+    <section class="bento" id="features">
+      <div class="section-title"><span>01 / ОСНОВА</span><h2>Что изменилось по-настоящему</h2></div>
+      <div class="bento-grid">
+        <article class="b large"><div class="tag">ESP REBUILD</div><h3>ESP, который снова видит игроков</h3><p>Исправлен шаг структуры сущностей: <code>0x78</code> вместо старого <code>0x70</code>. Координата головы берётся из кости, а не ставится отдельно.</p><div class="mini-bars"><i></i><i></i><i></i><i></i></div></article>
+        <article class="b large"><div class="tag">SKINCHANGER</div><h3>Реальные fallback-атрибуты</h3><p>Paint Kit, seed, wear и StatTrak записываются в активное оружие, затем проверяются чтением. Сброс возвращает сохранённые исходные значения.</p><div class="swatches"><i></i><i></i><i></i><i></i></div></article>
+        <article class="b"><div class="tag">AIM</div><h3>Aimbot</h3><p>Цель по кости головы, FOV, плавность и клавиша захвата.</p></article>
+        <article class="b"><div class="tag">MOVE</div><h3>Bhop + стрейфы</h3><p>F3 и F4. Воздушные стрейфы A/D с движением мыши.</p></article>
+        <article class="b accent-b"><div class="tag">RELAY</div><h3>Процесс один</h3><p>Сервер и конфиг живут в памяти главного приложения. Ни exe релея, ни json, ни дочернего процесса.</p></article>
+        <article class="b"><div class="tag">UI</div><h3>Новый каркас</h3><p>Широкая боковая навигация, новые разделы «Бой» и «SkinChanger», тёмный янтарный стиль.</p></article>
+      </div>
+    </section>
+
+    <section class="studio" id="studio">
+      <div class="section-title"><span>02 / СТУДИЯ</span><h2>Проверь модули прямо здесь</h2></div>
+      <div class="studio-wrap">
+        <div class="studio-controls">
+          <div class="tabs" role="tablist"><button class="active" type="button" data-mode="esp">ESP</button><button type="button" data-mode="aim">Aim</button><button type="button" data-mode="skin">Skin</button></div>
+          <div class="control-view active" data-panel="esp"><label>Яркость контура <output id="espVal">80%</output><input id="espRange" type="range" min="20" max="100" value="80"></label><label>Макс. дистанция <output id="distVal">180 м</output><input id="distRange" type="range" min="40" max="300" value="180"></label></div>
+          <div class="control-view" data-panel="aim"><label>Радиус FOV <output id="fovVal">110 px</output><input id="fovRange" type="range" min="30" max="240" value="110"></label><p>Нажми на поле, чтобы выбрать демо-цель.</p></div>
+          <div class="control-view" data-panel="skin"><div class="skin-list"><button class="active" type="button" data-skin="Redline" data-paint="#c9423b" data-id="282">Redline</button><button type="button" data-skin="Asiimov" data-paint="#f2a541" data-id="279">Asiimov</button><button type="button" data-skin="Vulcan" data-paint="#4ec6d8" data-id="302">Vulcan</button></div></div>
+        </div>
+        <div class="demo-canvas" id="demoCanvas">
+          <div class="demo-grid"></div><div class="fov-ring" id="fovRing"></div><div class="crosshair"></div>
+          <div class="enemy e1" id="targetDummy"><div class="esp-box"><b>TARGET</b><span class="hp"></span></div></div>
+          <div class="weapon-preview" id="weaponPreview"><span>AK-47</span><b id="skinName">Redline</b><small id="paintId">Paint Kit #282</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="setup-show" id="setup">
+      <div class="section-title"><span>03 / CUSTOM SETUP</span><h2>Мастер на шагах. Как в Inno, но свой.</h2><p>Это отдельный графический мастер установки: страницы, навигация, выбор компонентов и проверка файла.</p></div>
+      <div class="wizard-demo">
+        <div class="wizard-side" id="wizardSteps">
+          <button class="active" type="button" data-wstep="0">01 Приветствие</button><button type="button" data-wstep="1">02 Лицензия</button><button type="button" data-wstep="2">03 Папка</button><button type="button" data-wstep="3">04 Компоненты</button><button type="button" data-wstep="4">05 Проверка</button><button type="button" data-wstep="5">06 Установка</button><button type="button" data-wstep="6">07 Готово</button>
+        </div>
+        <div class="wizard-card"><span class="wk" id="wkNum">01</span><h3 id="wkTitle">Добро пожаловать</h3><p id="wkDesc">Семь отдельных экранов мастера с кнопками «Назад», «Далее» и «Отмена».</p><div class="wizard-next">Далее →</div></div>
+      </div>
+    </section>
+
+    <section class="screens" id="screens">
+      <div class="section-title"><span>04 / ИНТЕРФЕЙС</span><h2>Новый облик в приложении</h2></div>
+      <div class="shot-grid">
+        <button type="button" data-shot="assets/screens/home10.webp"><img src="assets/screens/home10.webp" alt="Обзор 1.0" loading="lazy"><span>Новый обзор</span></button>
+        <button type="button" data-shot="assets/screens/combat10.webp"><img src="assets/screens/combat10.webp" alt="Раздел Бой 1.0" loading="lazy"><span>Бой · Aim/Bhop</span></button>
+        <button type="button" data-shot="assets/screens/esp10.webp"><img src="assets/screens/esp10.webp" alt="Визуалы 1.0" loading="lazy"><span>Визуалы ESP</span></button>
+        <button type="button" data-shot="assets/screens/skins10.webp"><img src="assets/screens/skins10.webp" alt="SkinChanger 1.0" loading="lazy"><span>SkinChanger</span></button>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <div class="dl-copy"><span class="tag">ГОТОВО К ЗАГРУЗКЕ</span><h2>KIN1 Visuals 1.0</h2><p>Выбери мастер установки или один portable-файл.</p></div>
+      <div class="dl-cards">
+        <a class="dl featured" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v1.0/KIN1_Visuals_Setup_1.0.exe" download><small>CUSTOM WIZARD</small><b>Мастер установки</b><span>KIN1_Visuals_Setup_1.0.exe</span><strong>Скачать →</strong></a>
+        <a class="dl" href="https://github.com/G1ngurik/kin1-visuals/releases/download/v1.0/kin1_visuals_1.0_portable.exe" download><small>PORTABLE</small><b>Без установки</b><span>kin1_visuals_1.0_portable.exe</span><strong>Скачать →</strong></a>
+      </div>
+      <details class="hashes"><summary>SHA-256 и проверка файлов</summary>
+        <div class="hash-line"><code>KIN1_Visuals_Setup_1.0.exe</code><span data-hash="KIN1_Visuals_Setup_1.0.exe">9b3586c80eaa8dd2f71ebfc6224e3515cf7e08c7d9d16b13a2b0f1291e903365</span><button type="button" data-copy-hash="KIN1_Visuals_Setup_1.0.exe">Копировать</button></div>
+        <div class="hash-line"><code>kin1_visuals_1.0_portable.exe</code><span data-hash="kin1_visuals_1.0_portable.exe">dedcdafe01a0dc3d744e49044f424b0db2ef7e4439bd01bfac753e6916211ef6</span><button type="button" data-copy-hash="kin1_visuals_1.0_portable.exe">Копировать</button></div>
+      </details>
+    </section>
+  </main>
+  <footer><span>© 2026 KIN1 Visuals</span><a href="https://github.com/G1ngurik/kin1-visuals" target="_blank" rel="noopener">GitHub</a><span>Сторонний проект · используй на свой риск</span></footer>
+
+  <dialog id="shotModal"><button id="shotClose" type="button" aria-label="Закрыть">×</button><img id="shotFull" src="assets/screens/home10.webp" alt=""></dialog>
+  <script src="js/obsidian.js"></script>
 </body>
 </html>
