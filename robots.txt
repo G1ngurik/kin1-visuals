@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://g1ngurik.github.io/kin1-visuals/sitemap.xml
